@@ -51,3 +51,8 @@ SQL Concepts Covered
 * Functions
 * Triggers
 * Indexes
+
+
+AUTHOR
+
+K THANUJA
