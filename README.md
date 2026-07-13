@@ -53,6 +53,5 @@ SQL Concepts Covered
 * Indexes
 
 
-AUTHOR
-
+AUTHOR-
 K THANUJA
